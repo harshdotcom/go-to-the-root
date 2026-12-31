@@ -1,0 +1,1 @@
+{"41a69d0924d773d1":{"stdout":"goroutines: 10001 threads: 7\n","stderr":"","id":"scheduler"},"b4c3088427d7a20f":{"stdout":"cores: 4 Ps: 4\n","stderr":"","id":"scheduler"},"d1c5b7ed5701ad5e":{"stdout":"I got my turn after 17ms\n","stderr":"","id":"scheduler"}}

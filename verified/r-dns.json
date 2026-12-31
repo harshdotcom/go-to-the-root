@@ -1,0 +1,1 @@
+{"2061a14c7eaad31b":{"stdout":"45 bytes <nil>\n192.0.2.7 for 300 seconds\n","stderr":"","id":"dns"},"2dfa7ad69d86bffe":{"stdout":"29 bytes\n00 07 01 00 00 01 00 00 00 00 00 00\n\"\\x03tea\\aexample\\x00\\x00\\x01\\x00\\x01\"\n","stderr":"","id":"dns"},"3b08b4f2d1b68ca0":{"stdout":"www.tea.example\n\"\"\n","stderr":"","id":"dns"}}
